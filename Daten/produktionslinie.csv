@@ -1,0 +1,11 @@
+linie_id;linien_code;bezeichnung;nennleistung_stk_pro_stunde;standort
+1;LIN-01;Stanze 1;130;Halle C
+2;LIN-02;Stanze 2;150;Halle A
+3;LIN-03;Faltschachtelkleber;170;Halle C
+4;LIN-04;Kaschierung 1;130;Halle B
+5;LIN-05;Digitaldruck;150;Halle A
+6;LIN-06;Rillanlage;150;Halle C
+7;LIN-07;Stanze 3;140;Halle C
+8;LIN-08;Faltschachtelkleber 2;130;Halle A
+9;LIN-09;Wellpappen-Cutter;160;Halle B
+10;LIN-10;Endverpackung;150;Halle B
