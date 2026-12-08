@@ -4,9 +4,10 @@
 
 ## Inhalt
 
-- Excel-Arbeitsmappe mit Power-Query-Abfragen, Datenmodell, PivotTables, Dashboards und Fehlerbericht. Die Datei ist zu groß für die Vorschau auf GitHub und muss zum Ansehen heruntergeladen werden (Klick startet den Download): [AlpenPeak_Datenanalyse_Jan_Gombala.xlsx](https://github.com/gombala-jan/alpenpeak-erp-datenqualitaet-reporting/raw/main/AlpenPeak_Datenanalyse_Jan_Gombala.xlsx)
-- Dokumentation des Vorgehens und der Ergebnisse: [AlpenPeak_Projektdokumentation_Jan_Gombala.pdf](AlpenPeak_Projektdokumentation_Jan_Gombala.pdf)
-- 11 CSV-Quelldateien (simuliert): [Daten/](Daten/)
+- [AlpenPeak_Datenanalyse_Jan_Gombala.xlsx](https://github.com/gombala-jan/alpenpeak-erp-datenqualitaet-reporting/raw/main/AlpenPeak_Datenanalyse_Jan_Gombala.xlsx)
+**Excel-Arbeitsmappe mit Power-Query-Abfragen, Datenmodell, PivotTables, Dashboards und Fehlerbericht. Die Datei ist zu groß für die Vorschau auf GitHub und muss zum Ansehen heruntergeladen werden (Klick startet den Download)** 
+- [AlpenPeak_Projektdokumentation_Jan_Gombala.pdf](AlpenPeak_Projektdokumentation_Jan_Gombala.pdf) Dokumentation des Vorgehens und der Ergebnisse. 
+- [Daten/](Daten/) 11 CSV-Quelldateien (simuliert).
 
 ## Ergebnisse (Auswahl)
 
